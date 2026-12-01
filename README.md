@@ -20,6 +20,12 @@ View the original document alongside extracted content. Navigate pages and block
 
 ![Document details — original material and extracted content](docs/images/document-detail-en.png)
 
+## From a question to a visual answer
+
+Ask about your data and inspect the evidence behind the response. Source references connect the answer to the original material, while interactive charts let you explore the cited values.
+
+![Conversation with source references and an interactive chart](docs/images/conversation-en.png)
+
 ## What you can do
 
 - **Bring your materials together.** Import PDFs, Word documents, spreadsheets, Markdown, text, HTML, CSV, and images. Create notes and tables directly in your workspace.

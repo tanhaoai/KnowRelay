@@ -20,6 +20,12 @@
 
 ![文档详情：原始资料与提取内容对照](docs/images/document-detail.png)
 
+## 从提问到可视化回答
+
+围绕资料中的数据提问，沿着引用检查回答依据。交互图表直接展示引用范围内的数据，支持切换视图、筛选和查看来源。
+
+![带有来源引用与交互图表的对话](docs/images/conversation.png)
+
 ## 你可以用它做什么
 
 - **汇集资料。** 导入 PDF、Word、Excel、Markdown、文本、HTML、CSV 和图片，也可以直接创建笔记与表格。
